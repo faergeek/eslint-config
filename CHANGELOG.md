@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file. See
 [conventional commits](https://www.conventionalcommits.org/) for commit
 guidelines.
 
+## Unreleased
+
+### Fixes
+
+- update eslint monorepo to v10
+
 ## 8.2.4 (2026-07-20)
 
 ### Fixes
